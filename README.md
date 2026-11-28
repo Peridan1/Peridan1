@@ -1,69 +1,64 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2C00FA&height=150&section=header&text=Daniel%20(Peridan)&fontSize=40&fontAlignY=35&fontColor=FADD00&desc=Desenvolvedor%20Full%20Stack&descAlignY=55&descSize=15" />
-</div>
-
-<div align="center">
-  <p><strong>Transformando ideias em interfaces modernas e sistemas escaláveis.</strong></p>
-  
-  <a href="https://peridandev.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Acesse_meu_Portfólio-2C00FA?style=for-the-badge&logoColor=white" alt="Portfólio" />
+  <a href="https://peridev.com.br" target="_blank">
+    <img src="./assets/header-neon.svg" alt="Daniel Pereira (Peridan) — Desenvolvedor Full Stack" width="100%" />
   </a>
 </div>
 
-<br>
+<p align="center">
+  <strong>Construo aplicações web, APIs, apps mobile e automações com foco em produto real, código limpo e entrega em produção.</strong>
+</p>
 
-## 👨‍💻 Sobre Mim
-
-Sou um desenvolvedor brasileiro apaixonado por tecnologia e focado em criar soluções eficientes. Atualmente, curso **Sistemas para Internet** na UniALFA e atuo na área de Desenvolvimento de Software na **Prefeitura de Umuarama**, onde crio e mantenho soluções internas (como ERPs de Gestão de Frotas). 
-
-- 🎯 **Foco atual:** Evoluir em arquiteturas modernas (Next.js, Tailwind, Laravel) e boas práticas de Engenharia de Software.
-- 💡 **Interesses:** Clean Architecture, UI/UX, e aplicações Mobile com React Native.
-
-<div align="left">
+<p align="center">
+  <a href="https://peridev.com.br" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_Portfólio_&_Currículo-peridev.com.br-0B1020?style=for-the-badge&labelColor=2563EB&color=0B1020" alt="Portfólio peridev.com.br" />
+  </a>
   <a href="https://www.linkedin.com/in/daniel-satel-pereira/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-374550?style=flat-square&logo=linkedin&logoColor=FADD00" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Daniel_Pereira-0B1020?style=for-the-badge&logo=linkedin&logoColor=FACC15&labelColor=0B1020&color=1E293B" alt="LinkedIn" />
   </a>
-  <a href="mailto:danielsatelpereira@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-374550?style=flat-square&logo=gmail&logoColor=FADD00" alt="Gmail" />
+  <a href="mailto:danielsatelpereira@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contato-0B1020?style=for-the-badge&logo=gmail&logoColor=F43F5E&labelColor=0B1020&color=1E293B" alt="Email" />
   </a>
-</div>
+</p>
 
 ---
 
-## 🚀 Projetos em Destaque
+### ⚡ Stack Principal
 
-Aqui estão alguns dos meus principais trabalhos recentes (veja todos os detalhes no meu portfólio):
-
-### 1. Sistema de Gestão de Frotas (FleetManager)
-Sistema interno robusto (ERP) desenvolvido para a Prefeitura de Umuarama, focado no controle de veículos do pátio e gestão municipal.
-- **Stack:** Laravel 12, MySQL, Tailwind CSS, Docker (Sail). (Será adicionado no futuro após uma sanitização)
-
-### 2. Hub de ONGs (Bem-Digital)
-Plataforma modular para instituições realizarem campanhas de doação, com controle de estoque e registro de contribuintes.
-- **Stack:** Laravel, Alpine.js, Tailwind CSS, DaisyUI.
-
-### 3. Chopits
-E-commerce desenvolvido como projeto acadêmico do 4º semestre, focado em interatividade e tipagem estática.
-- **Stack:** TypeScript, Next.js.
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-0B1020?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-0B1020?style=flat-square&logo=next.js&logoColor=F8FAFC" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-0B1020?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
+  <img src="https://img.shields.io/badge/React_Native-0B1020?style=flat-square&logo=react&logoColor=FACC15" alt="React Native" />
+  <img src="https://img.shields.io/badge/Java_21-0B1020?style=flat-square&logo=openjdk&logoColor=F43F5E" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Spring_Boot-0B1020?style=flat-square&logo=springboot&logoColor=4ADE80" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/PHP-0B1020?style=flat-square&logo=php&logoColor=38BDF8" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-0B1020?style=flat-square&logo=laravel&logoColor=F43F5E" alt="Laravel" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0B1020?style=flat-square&logo=postgresql&logoColor=38BDF8" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-0B1020?style=flat-square&logo=mysql&logoColor=FACC15" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Docker-0B1020?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-0B1020?style=flat-square&logo=kubernetes&logoColor=38BDF8" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Python-0B1020?style=flat-square&logo=python&logoColor=FACC15" alt="Python" />
+</p>
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+### 🚀 Destaques (resumo — veja tudo em [peridev.com.br](https://peridev.com.br))
 
-<div align="left">
-  <img src="https://img.shields.io/badge/TypeScript-4145A5?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-4145A5?style=flat-square&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-4145A5?style=flat-square&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4145A5?style=flat-square&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-4145A5?style=flat-square&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-4145A5?style=flat-square&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-4145A5?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4145A5?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-4145A5?style=flat-square&logo=docker&logoColor=white" />
-</div>
+- **Full Stack & Institucional:** sistemas internos em Laravel/PostgreSQL na **Prefeitura de Umuarama**, TCC **Fluxo Social** (Java 21, Spring Boot, React 19, Docker) e projetos comerciais em Next.js/Supabase.
+- **Front-end & Mobile:** **[trab-chopits](https://github.com/Peridan1/trab-chopits)** (React 19, TypeScript, Vite, Docker, Nginx, CI), **[curriculo](https://github.com/Peridan1/curriculo)** (Next.js 16 bilíngue) e **[bilhete-facil](https://github.com/Peridan1/bilhete-facil)** (React Native + Expo).
+- **Back-end, DevOps & QA:** **[investimentos-php-poo](https://github.com/Peridan1/investimentos-php-poo)** (PHP OO + MySQL) e **[relatorio-qa-sifiti](https://github.com/Peridan1/relatorio-qa-sifiti)** (BDD/Gherkin e rastreabilidade Front-end ↔ MySQL).
 
-<br>
+> Quer ver telas, arquitetura, experiência profissional e currículo completo? Acesse **[peridev.com.br](https://peridev.com.br)**.
+
+---
+
+### 📊 Métricas do Perfil
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Peridan1&show_icons=true&hide_border=true&bg_color=0B1020&title_color=FACC15&text_color=E2E8F0&icon_color=38BDF8&ring_color=F43F5E&locale=pt-br" alt="Estatísticas do GitHub de Peridan1" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Peridan1&layout=compact&hide_border=true&bg_color=0B1020&title_color=FACC15&text_color=E2E8F0&locale=pt-br" alt="Linguagens mais usadas por Peridan1" />
+</p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=7A6740&height=4&width=100%" />
+  <img src="./assets/divider-neon.svg" alt="Separador neon" width="100%" />
 </div>
